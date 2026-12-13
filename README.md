@@ -84,3 +84,22 @@ I am an AI/software engineer based in Shanghai and an M.S. in Computer Science (
 </div>
 
 ---
+
+### 📊 GitHub Activity & Metrics
+
+<div align="center">
+
+  <a href="https://github.com/olmurphy">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=olmurphy&theme=tokyo-night&hide_border=true&area=true" alt="Owen's GitHub Activity Graph" />
+  </a>
+
+  <p>
+    <img src="https://streak-stats.demolab.com?user=olmurphy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </p>
+
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api?username=olmurphy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" height="165" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=olmurphy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  </p>
+
+</div>
