@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Owen Li Murphy (李晓党)</h1>
 
 <p align="center">
-  <b>M.S. in Computer Science (Machine Learning) @ Georgia Tech</b> · <b>AI & Software Engineer @ Global Business AI</b> · <b>Visiting Researcher @ SIMIS</b>
+  <b>M.S. in Computer Science (Machine Learning) @ Georgia Tech</b> · <b>AI & Software Engineer @ Global Business AI</b>
 </p>
 
 <p align="center">
