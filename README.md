@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://olmurphy.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Website-olmurphy.github.io-1f4e79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website"/>
+  <a href="https://owenmurphy2022.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Website-owenmurphy2022.github.io-1f4e79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website"/>
   </a>
   <a href="https://scholar.google.com/citations?user=A667B6MAAAAJ&hl=zh-CN" target="_blank">
     <img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/olmurphy?style=flat-square&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/olmurphy?style=flat-square&logo=github" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=olmurphy&label=Profile%20Views&color=1f4e79&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/owenmurphy2022?style=flat-square&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/owenmurphy2022?style=flat-square&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=owenmurphy2022&label=Profile%20Views&color=1f4e79&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
@@ -31,12 +31,12 @@
 
 I am an AI/software engineer based in Shanghai and an M.S. in Computer Science (Machine Learning) student at **Georgia Institute of Technology** (transitioning to the on-campus Research Thesis Track in August 2027), preparing for a Ph.D. in computer science or computational biology.
 
-- 🔬 **Research Focus ([Research Statement →](https://olmurphy.github.io/research)):**
+- 🔬 **Research Focus ([Research Statement →](https://owenmurphy2022.github.io/research)):**
   - **Reliable Deep Learning:** Calibration, selective prediction (abstention), and robustness under distribution shift.
   - **Computational Biology:** Deep learning for single-cell and spatial omics, structural biology, and molecular modeling.
   - **Multi-Agent Systems:** Game-theoretic swarm governance, peer prediction, and incentive-compatible alignment.
-- 🛠️ **Engineering ([Education & Experience →](https://olmurphy.github.io/education)):** Architecting multi-tenant LLM platforms, real-time streaming data planes, and distributed backend systems (formerly Software Engineer at **IBM Consulting**; B.S. in Mathematics & Computer Science from **Baylor University**).
-- 📐 **Mathematical Foundations ([Self-Study →](https://olmurphy.github.io/learning)):** Spectral graph theory, differential geometry, functional analysis, matrix theory, and stochastic processes.
+- 🛠️ **Engineering ([Education & Experience →](https://owenmurphy2022.github.io/education)):** Architecting multi-tenant LLM platforms, real-time streaming data planes, and distributed backend systems (formerly Software Engineer at **IBM Consulting**; B.S. in Mathematics & Computer Science from **Baylor University**).
+- 📐 **Mathematical Foundations ([Self-Study →](https://owenmurphy2022.github.io/learning)):** Spectral graph theory, differential geometry, functional analysis, matrix theory, and stochastic processes.
 
 ---
 
@@ -44,10 +44,10 @@ I am an AI/software engineer based in Shanghai and an M.S. in Computer Science (
 
 | Work | Focus | Links |
 | :--- | :--- | :--- |
-| **Multi-Agent Swarm Governance via Multi-Task Peer Prediction** | Game theory, mechanism design, Knowledge-Free Correlated Agreement (Submitted to NeurIPS 2026) | [Publications](https://olmurphy.github.io/publications) |
-| **CIFAR-10 Confidence & Abstention Under Distribution Shift** | Selective prediction & AugMix robustness on Wide ResNets (`CIFAR-10-C`, `CIFAR-10.1`) | [Code](https://github.com/olmurphy/dl-neurips-bound) · [Details](https://olmurphy.github.io/projects) |
-| **MS Research Playbook** | Operational guide for Master's students targeting research output and Ph.D. admissions | [Code](https://github.com/olmurphy/ms-research-playbook) |
-| **BetterMe** | Full-stack AI roleplay platform built in 24 hours at La French Tech Shanghai Hackathon | [Code](https://github.com/olmurphy/BetterMe) · [Projects](https://olmurphy.github.io/projects) |
+| **Multi-Agent Swarm Governance via Multi-Task Peer Prediction** | Game theory, mechanism design, Knowledge-Free Correlated Agreement (Submitted to NeurIPS 2026) | [Publications](https://owenmurphy2022.github.io/publications) |
+| **CIFAR-10 Confidence & Abstention Under Distribution Shift** | Selective prediction & AugMix robustness on Wide ResNets (`CIFAR-10-C`, `CIFAR-10.1`) | [Code](https://github.com/owenmurphy2022/dl-neurips-bound) · [Details](https://owenmurphy2022.github.io/projects) |
+| **MS Research Playbook** | Operational guide for Master's students targeting research output and Ph.D. admissions | [Code](https://github.com/owenmurphy2022/ms-research-playbook) |
+| **BetterMe** | Full-stack AI roleplay platform built in 24 hours at La French Tech Shanghai Hackathon | [Code](https://github.com/owenmurphy2022/BetterMe) · [Projects](https://owenmurphy2022.github.io/projects) |
 
 ---
 
@@ -89,17 +89,17 @@ I am an AI/software engineer based in Shanghai and an M.S. in Computer Science (
 
 <div align="center">
 
-  <a href="https://github.com/olmurphy">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=olmurphy&theme=tokyo-night&hide_border=true&area=true" alt="Owen's GitHub Activity Graph" />
+  <a href="https://github.com/owenmurphy2022">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=owenmurphy2022&theme=tokyo-night&hide_border=true&area=true" alt="Owen's GitHub Activity Graph" />
   </a>
 
   <p>
-    <img src="https://streak-stats.demolab.com?user=olmurphy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=owenmurphy2022&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </p>
 
   <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=olmurphy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" height="165" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=olmurphy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+    <img src="https://github-readme-stats.vercel.app/api?username=owenmurphy2022&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" height="165" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=owenmurphy2022&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
   </p>
 
 </div>
